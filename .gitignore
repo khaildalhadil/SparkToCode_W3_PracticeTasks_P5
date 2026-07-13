@@ -1,0 +1,51 @@
+## Core build outputs
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+x64/
+x86/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+
+## .NET Core artifacts
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+## Visual Studio working files
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+## Visual Studio Code
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+## JetBrains Rider
+.idea/
+*.sln.imb
+
+## Rider Personal User Settings
+.idea/.idea.*/.idea/userMaps/
+.idea/.idea.*/.idea/workspace.xml
+
+## User-specific files & local app settings
+appsettings.Development.json
+appsettings.local.json
+secrets.json
+
+## Testing outputs
+[Tt]est[Rr]esult*/
+BenchmarkDotNet.Artifacts/
+
+## OS specific files
+.DS_Store
+Thumbs.db
